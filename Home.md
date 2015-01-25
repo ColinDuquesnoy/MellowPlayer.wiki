@@ -4,7 +4,7 @@
 
 Welcome to MellowPlayer, the cross-platform cloud music player!
 
-This wiki is the main source of documentation for developers working on (or contributing to) the MellowPlayer project. You are encouraged to come and share all kind of personal contributions: new pages, improvements to existing pages, or even simple corrections.
+This wiki is the main source of documentation for developers working on (or contributing to) the MellowPlayer project.
 
 Use the table of content on the right to quickly navigate trough the pages.
 
