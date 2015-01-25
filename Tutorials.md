@@ -6,4 +6,4 @@ We made a series of tutorial to help you get started contributing to MellowPlaye
 - [[Adding a new music streaming service|[Tutorial]-Adding-a-new-music-streaming-service]] (for developers)
 - [[Adding a new extension plugin|[Tutorial]-Adding-a-new-extension-plugin]] (for developers)
 
-#### [[Next: Setting up a development environment|[Tutorial]-Setting-up-a-development-environment]]
+#### [[Next: Setting up a development environment >>|[Tutorial]-Setting-up-a-development-environment]]
