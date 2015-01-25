@@ -1,6 +1,6 @@
 ## History, motivations and goals
 
-MellowPlayer is born from the need of a Qt-based alternative to [NuvolaPlayer]() for the [KaOS linux distribution]()
+MellowPlayer is born from the need of a Qt-based alternative to [NuvolaPlayer](https://tiliado.eu/nuvolaplayer/) for the [KaOS linux distribution](http://kaosx.us/)
 
 Here are the initial goals:
   - the application should embed a web view of the music streaming service (the same as you see in a regular browser) and should provide an integration with the desktop (media keys support, global shortcuts, notifications,...).
