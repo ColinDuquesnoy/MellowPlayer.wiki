@@ -1,3 +1,3 @@
 ### Table of content
 
-- [[About mellow|about-mellow-player]]
+- [[About MellowPlayer|about-mellow-player]]
