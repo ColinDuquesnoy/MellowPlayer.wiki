@@ -1,7 +1,7 @@
 ### Table of content
 
 - [[Home|home]]
-- [[About MellowPlayer|about-mellow-player]]
+- [[About MellowPlayer|About-Mellow-Player-(history,-motivations-and-goals)]]
 - [[Roadmap|roadmap]]
 - [[Project structure|project-structure]]
 - [[Coding guidelines|coding-guidelines]]
