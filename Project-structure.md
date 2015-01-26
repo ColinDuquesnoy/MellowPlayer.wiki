@@ -12,6 +12,6 @@ When you're adding a new plugin to the application, all you need to know is the 
 
 The plugin system is based on Qt's [Plug & Paint Example](http://doc.qt.io/qt-5/qtwidgets-tools-plugandpaint-example.html).
 
-We choose to use static plugins instead of dynamic plugins (dll/shared object) to simplify both the deployement procedure and the workflow documentation.
+We choose to use static plugins instead of dynamic plugins (dll/shared object) to simplify both the deployment procedure and the documentation for adding new plugins.
 
 #### [[Next: Coding guidelines >>|coding-guidelines]]
