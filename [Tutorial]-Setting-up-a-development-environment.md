@@ -32,9 +32,13 @@ sudo pacman -S qt5 qt5-tools qtcreator
 - Open MellowPlayer.pro from QtCreator (Open Project).
 - Build the application and make sure you can run if from the IDE before you start coding.
 - Open a terminal at the root of the source directory (you can do this right from within QtCreator):
+
 ![Open a terminal](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/open-terminal.png)
+
 - type the following command: ```python devhelper.py``` and make sure you see the below menu:
+
 ![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/devhelper-menu.png)
+
 - Bravo! You finished the setup!
 
 #### [[Next: Adding or updating a translation >>|[Tutorial]-Adding-or-updating-a-translation]]
