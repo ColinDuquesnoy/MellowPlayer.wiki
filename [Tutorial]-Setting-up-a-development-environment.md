@@ -2,14 +2,6 @@ This tutorial will guide you through the installation of the tools needed to wor
 
 This tutorial is meant for both developers and non developers (e.g. translators).
 
-To setup a development environment, you'll need to install:
-
-- the latest Qt SDK
-- Qt Creator
-- Python (used for an internal development helper tool).
-
-The exact steps needed to install those tools on your favorite platform are described in the below sections.
-
 ### GNU/Linux
 
 - install **qt5** and **qt creator**. The exact package names will likly vary depending on your distribution.
