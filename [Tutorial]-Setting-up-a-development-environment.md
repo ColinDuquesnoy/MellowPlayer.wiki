@@ -5,7 +5,7 @@ This tutorial is meant for both developers and non developers (e.g. translators)
 ### GNU/Linux
 
 - install **qt5** and **qt creator**. The exact package names will likly vary depending on your distribution.
-  On KDE, you'll also need to install: Khttps://github.com/ColinDuquesnoy/MellowPlayer/wiki/%5BTutorial%5D-Setting-up-a-development-environment/_edit#Notifications and KGlobalAccel.   
+  On KDE, you'll also need to install: ``KNotifications`` and ``KGlobalAccel``.
 
 ### Windows
 
