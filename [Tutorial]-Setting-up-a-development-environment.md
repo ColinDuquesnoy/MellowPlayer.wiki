@@ -16,7 +16,7 @@ This tutorial is meant for both developers and non developers (e.g. translators)
 
 ### OS X
 
-- install the latest Qt SDK
+- install the latest [Qt SDK](http://www.qt.io/download-open-source/)
 
 ## Checking the installation
 
