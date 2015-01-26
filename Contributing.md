@@ -7,7 +7,7 @@ To start contributing to the project:
 1. Read the [contributing guidelines](https://github.com/ColinDuquesnoy/MellowPlayer/blob/master/CONTRIBUTING.md)
 2. [Fork the project](https://guides.github.com/activities/forking/) on [github](https://github.com/ColinDuquesnoy/MellowPlayer)
 2. [[Setup a development environment|[Tutorial]-Setting-up-a-development-environment]]
-3. Read the tutorials
+3. Read the [[tutorials|tutorials]]
 
 *Feel free to open an issue (or an early pull request) on the bug tracker if you have any question!*
 
