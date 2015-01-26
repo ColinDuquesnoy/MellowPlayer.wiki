@@ -4,8 +4,16 @@ This tutorial is meant for both developers and non developers (e.g. translators)
 
 ### GNU/Linux
 
-- install **qt5** and **qt creator**. The exact package names will likly vary depending on your distribution.
-  On KDE, you'll also need to install: ``KNotifications`` and ``KGlobalAccel``.
+Install **qt5**, **qt5-tools** and **qtcreator**. The exact package names will likely vary depending on the distribution.
+
+For KDE Sc or Plasma5, you'll also need to install: ``KNotifications`` and ``KGlobalAccel``.
+
+For example, on KaOS, you would run the following command to setup everything:
+
+```bash
+sudo pacman -S qt5 qt5-tools qtcreator
+```
+
 
 ### Windows
 
@@ -20,14 +28,13 @@ This tutorial is meant for both developers and non developers (e.g. translators)
 
 ## Checking the installation
 
-- open the project in Qt Creator
-- make sure you can build the project and that you can run the application you just built.
-- open a terminal at the root of the source directory (you can do this right from within QtCreator):
-
+- Open QtCreator
+- Open MellowPlayer.pro from QtCreator (Open Project).
+- Build the application and make sure you can run if from the IDE before you start coding.
+- Open a terminal at the root of the source directory (you can do this right from within QtCreator):
 ![Open a terminal](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/open-terminal.png)
-
 - type the following command: ```python devhelper.py``` and make sure you see the below menu:
-
 ![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/devhelper-menu.png)
+- Bravo! You finished the setup!
 
 #### [[Next: Adding or updating a translation >>|[Tutorial]-Adding-or-updating-a-translation]]
