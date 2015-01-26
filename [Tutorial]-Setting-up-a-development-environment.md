@@ -1,6 +1,6 @@
-This tutorial will guide you through the installation of the tools needed to work on MellowPlayer.
+*This tutorial will guide you through the installation of the tools needed to work on MellowPlayer. This tutorial is meant for both developers and non developers (e.g. translators).*
 
-This tutorial is meant for both developers and non developers (e.g. translators).
+## Installing the needed tools
 
 ### GNU/Linux
 
