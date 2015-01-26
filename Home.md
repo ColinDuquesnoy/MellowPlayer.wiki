@@ -8,4 +8,4 @@ This wiki is the main source of documentation for developers working on (or cont
 
 Use the *Table of content* on the right to quickly navigate through the pages.
 
-#### [[Next: About MellowPlayer >>|about-mellow-player]]
+#### [[Next: About MellowPlayer >>|about-mellowplayer]]
