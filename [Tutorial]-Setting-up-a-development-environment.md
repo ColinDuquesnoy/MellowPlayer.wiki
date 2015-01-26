@@ -35,7 +35,7 @@ sudo pacman -S qt5 qt5-tools qtcreator
 
 ![Open a terminal](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/open-terminal.png)
 
-- type the following command: ```python devhelper.py``` and make sure you see the below menu:
+- type this command: ```python devhelper.py``` and make sure you can see the following menu:
 
 ![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/devhelper-menu.png)
 
