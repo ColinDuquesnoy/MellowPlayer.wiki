@@ -23,7 +23,7 @@ Typically, you'll want to interact with the player using it's javascript API. Yo
 
 We cannot give you much support once you get there, it's up to you to find and explore the JavaScript API of the service you want to integrate. Some services (such as grooveshark) have a well documented API some other have outdated document (Deezer) or non-existant documentation. In such cases, it's a good idea to use the firefox web console/inspector.
 
-## [Advanced] What did devhelper.py do?
+## What did devhelper.py do?
 
 A diff will explain that better than a long description:
 
