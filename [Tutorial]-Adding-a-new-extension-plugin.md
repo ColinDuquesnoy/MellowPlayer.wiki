@@ -1,7 +1,5 @@
 ## Setup
 
-## Setup
-
 To add a new plugin, we're going to use the devhelper tool.
 
 1. Open a terminal at the root of the project and run ``python devhelper.py``
