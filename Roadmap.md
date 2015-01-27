@@ -4,8 +4,7 @@
 Here are the task that must be done for the final release
 
 - [x] finish the documentation and the wiki (so that users can start contributing)
-- [ ] polish the MPRIS interface: we need an API to handle player capabolities (CanPlay,...). This means that the
-  plugin interfaces will have some more methods to implement
+- [ ] polish the MPRIS interface: we need an API to handle player capabilities (CanPlay,...). This means that the plugin interfaces will change (more methods to implement).
 - [ ] fix bugs found in the beta
 
 2.0.0
