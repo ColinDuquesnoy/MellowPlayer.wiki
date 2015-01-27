@@ -25,7 +25,7 @@ We cannot give you much support once you get there, it's up to you to find and e
 
 ## [Advanced] What did devhelper.py do?
 
-The easiest way to describe what the tool did is with a diff:
+A diff will explain that better than a long description:
 
 ``` diff
 From 8d9858972bc6c6452a6f4da9b4b31dc1874f4977 Mon Sep 17 00:00:00 2001
