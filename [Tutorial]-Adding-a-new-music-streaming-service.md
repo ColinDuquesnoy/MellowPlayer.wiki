@@ -12,7 +12,7 @@ To add a new plugin, we're going to use the devhelper tool.
 
    *If it does not appear, try to rebuild the whole application. If it still does not appear feel free to open an issue on the tracker.*
 
-5. You will find the code of you plugin under ``plugins/your_plugin_name`` and start coding!
+5. You will find the code of you plugin under ``plugins/your_plugin_name``.
 
 ## Implementing the plugin
 
