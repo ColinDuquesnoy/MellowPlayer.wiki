@@ -21,7 +21,9 @@ interface: [IStreamingService](http://colinduquesnoy.github.io/MellowPlayer/doc/
 
 Typically, you'll want to interact with the player using it's javascript API. You may use the ``runJavaScript`` to evaluate some JavaScript on the main web frame and get the result of the last evaluated statement.
 
-We cannot give you much support once you get there, it's up to you to find and explore the JavaScript API of the service you want to integrate. Some services (such as grooveshark) have a well documented API some other have outdated document (Deezer) or non-existant documentation. In such cases, it's a good idea to use the firefox web console/inspector. Some other services don't have a javascript at all, in that case you will need to manipulate the html content directly (or using JQuery).
+We cannot give you much support once you get there, it's up to you to find and explore the JavaScript API of the service you want to integrate. Some services (such as grooveshark) have a well documented API some other have outdated document (Deezer) or non-existant documentation. In such cases, it's a good idea to use the builtin inspector (available only if you build the application in debug mode).
+
+Some other services don't have a javascript at all, in that case you will need to manipulate the html content directly (or using JQuery).
 
 ## What did devhelper.py do?
 
