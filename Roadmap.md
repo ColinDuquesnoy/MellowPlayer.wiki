@@ -9,6 +9,12 @@ Here are the task that must be done for the final release
 - [x] add support for Mixcloud
 - [ ] fix bugs found in the beta
 
+A remote mobile app
+-------------------
+
+The team also plan to create a mobile app to control MellowPlayer remotely. We will start with an android app, port for other platforms will come later.
+
+
 2.0.0
 ------
 
