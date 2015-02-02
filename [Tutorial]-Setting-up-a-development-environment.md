@@ -33,11 +33,11 @@ sudo pacman -S qt5 qt5-tools qtcreator
 - Build the application and make sure you can run if from the IDE before you start coding.
 - Open a terminal at the root of the source directory (you can do this right from within QtCreator):
 
-![Open a terminal](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/open-terminal.png)
+![Open a terminal](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/doc/_static/open-terminal.png)
 
 - type this command: ```python devhelper.py``` and make sure you can see the following menu:
 
-![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/devhelper-menu.png)
+![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/doc/_static/devhelper-menu.png)
 
 - Bravo! You finished the setup!
 
