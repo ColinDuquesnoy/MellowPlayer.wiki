@@ -21,6 +21,6 @@ To start contributing to the project:
 
 To help you contribute easily to the project, we created a small utility script that will automate some boring tasks (such as adding the new default files for a new plugin,...). This tool is written in python and must be started from a terminal (a command line prompt on Windows).
 
-![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/devhelper-menu.png)
+![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/doc/_static/devhelper-menu.png)
 
 #### [[Next: Setting up a development environment >>|[Tutorial]-Setting-up-a-development-environment]]
