@@ -1,7 +1,11 @@
 ## User documentation
 
 - [[Installation|installation]]
+  - [[Installation|installation#gnulinux]]
+  - [[Installation|installation#os-x]]
+  - [[Installation|installation#windows]]
 - [[Features|features]]
+- [[Know issues|known-issues]]
 
 ## Developer documentation
 
