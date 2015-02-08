@@ -1,3 +1,7 @@
+## FAQ
+
+## Known issues
+
 Here is the list of the known issues:
 
 - 1) On OS X, the application might crash on exit if the audio backend is running. We have yet to investigate why this happen.
