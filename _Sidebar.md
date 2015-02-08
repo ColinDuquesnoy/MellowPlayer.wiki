@@ -1,9 +1,9 @@
 ## User documentation
 
-- [[About MellowPlayer|about-mellowplayer]]
 
 ## Developer documentation
 
+- [[About MellowPlayer|about-mellowplayer]]
 - [[Roadmap|roadmap]]
 - [[Project structure|project-structure]]
 - [[Coding guidelines|coding-guidelines]]
