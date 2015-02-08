@@ -5,6 +5,7 @@
   - [[OS X|installation#os-x]]
   - [[Windows|installation#windows]]
 - [[Features|features]]
+- [[Getting started|getting-started]]
 - [[Known issues|known-issues]]
 
 ## Developer documentation
