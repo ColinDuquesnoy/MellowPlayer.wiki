@@ -1,9 +1,9 @@
 ## User documentation
 
 - [[Installation|installation]]
-  - [[Installation|installation#gnulinux]]
-  - [[Installation|installation#os-x]]
-  - [[Installation|installation#windows]]
+  - [[GNU/Linux|installation#gnulinux]]
+  - [[OS X|installation#os-x]]
+  - [[Windows|installation#windows]]
 - [[Features|features]]
 - [[Known issues|known-issues]]
 
