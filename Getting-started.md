@@ -31,6 +31,8 @@ Most GNU/Linux Desktop Environments have a MPRIS client interface that sits in t
 
 - Gnome:
 
+![MPRIS Plasma 5](https://github.com/ColinDuquesnoy/MellowPlayer/blob/master/doc/_static/mpris-player-gnome.png)
+
 ## Switching streaming service
 
 You can change the active music streaming service at anytime, just go to the *Application* and click on *Selec a music streaming service*.
