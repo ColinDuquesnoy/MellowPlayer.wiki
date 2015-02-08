@@ -8,5 +8,3 @@ This wiki is divided in two parts:
 
 - the user documentation
 - the developer documentation
-
-#### [[Next: About MellowPlayer >>|about-mellowplayer]]
