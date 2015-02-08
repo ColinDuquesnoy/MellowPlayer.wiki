@@ -1,5 +1,7 @@
 ## User documentation
 
+- [[Installation|installation]]
+- [[Features|features]]
 
 ## Developer documentation
 
