@@ -15,7 +15,8 @@ This wiki is divided in two parts:
   - [[OS X|installation#os-x]]
   - [[Windows|installation#windows]]
 - [[Features|features]]
-- [[Known issues|known-issues]]
+- [[Getting started|getting-started]]
+- [[FAQ & Known Issues|faq-&-known-issues]]
 
 ### Developer documentation
 
