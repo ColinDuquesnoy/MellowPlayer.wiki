@@ -1,12 +1,12 @@
-### Table of content
+### User Documentation
 
-- [[Home|home]]
 - [[About MellowPlayer|about-mellowplayer]]
+
+### Developer Documentation
 - [[Roadmap|roadmap]]
 - [[Project structure|project-structure]]
 - [[Coding guidelines|coding-guidelines]]
 - [[Contributing|contributing]]
-- [[Tutorials|tutorials]]
   - [[Setting up a development environment|[Tutorial]-Setting-up-a-development-environment]]
   - [[Adding or updating a translation |[Tutorial]-Adding-or-updating-a-translation]]
   - [[Adding a new music streaming service|[Tutorial]-Adding-a-new-music-streaming-service]]
