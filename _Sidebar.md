@@ -6,7 +6,7 @@
   - [[Windows|installation#windows]]
 - [[Features|features]]
 - [[Getting started|getting-started]]
-- [[Known issues|known-issues]]
+- [[FAQ & Known Issues|faq-&-known-issues]]
 
 ## Developer documentation
 
