@@ -43,7 +43,7 @@ To start the program, either start it from your applications menu or run the fol
 MellowPlayer
 ```
 
-The list of build options and the required dependencies are listed in the [README]().
+The list of build options and the required dependencies are listed in the [README](https://github.com/ColinDuquesnoy/MellowPlayer/blob/master/README.md).
 
 ## OS X
 
