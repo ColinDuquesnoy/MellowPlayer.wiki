@@ -5,7 +5,7 @@
   - [[Installation|installation#os-x]]
   - [[Installation|installation#windows]]
 - [[Features|features]]
-- [[Know issues|known-issues]]
+- [[Known issues|known-issues]]
 
 ## Developer documentation
 
