@@ -11,7 +11,11 @@ This wiki is divided in two parts:
 ### User documentation
 
 - [[Installation|installation]]
+  - [[GNU/Linux|installation#gnulinux]]
+  - [[OS X|installation#os-x]]
+  - [[Windows|installation#windows]]
 - [[Features|features]]
+- [[Known issues|known-issues]]
 
 ### Developer documentation
 
