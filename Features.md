@@ -4,6 +4,7 @@
    - [Grooveshark Mobile](http://html5.grooveshark.com/) (on GNU/Linux and OS X only)
    - [Mixcloud](http://www.mixcloud.com/)
    - [Deezer](http://www.deezer.com/)
+   - [Soundcloud](http://www.soundclound.com)
 - System tray integration and notifications
 - Mpris2 support (GNU/Linux only)
 - Global shortcuts support (Media Keys or custom shortcut)
