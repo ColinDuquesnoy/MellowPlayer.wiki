@@ -1,6 +1,13 @@
 *This tutorial will guide you through the installation of the tools needed to work on MellowPlayer, it is meant for both developers and non developers.*
 
-## Installing the needed tools
+- [[Install the needed tools|[Tutorial]-Setting-up-a-development-environment#install-the-needed-tools]]
+  - [[GNU/Linux|[Tutorial]-Setting-up-a-development-environment#gnulinux]]
+  - [[Windows|[Tutorial]-Setting-up-a-development-environment#windows]]
+  - [[OS X|[Tutorial]-Setting-up-a-development-environment#osx]]
+- [[Compile and run|[Tutorial]-Setting-up-a-development-environment#compile-and-run]]
+
+
+## Install the needed tools
 
 ### GNU/Linux
 
@@ -22,18 +29,21 @@ sudo pacman -S qt5 qt5-tools qtcreator
 sudo apt-get install qtbase5-dev qtbase5-dev-tools qt5-qmake qtbase5-private-dev libqt5webkit5-dev
 ```
 
-If compiling with ``unity_support`` option enabled, you'll need to install the following extra package:
+If compiling with ``unity_support`` option enabled, you'll need to install the following extra packages:
 
 ```bash
 sudo apt-get install libdbusmenu-qt5-dev
 ```
 
-If compiling with ``kde_support`` option enabled, you'll need to install the following extra package:
+If compiling with ``kde_support`` option enabled, you'll need to install the following extra packages:
 
 ```bash
 sudo apt-get install libkf5notifications-dev, libkf5globalaccel-dev
 ```
 ### Windows
+
+MellowPlayer does not work well with Qt5 on Windows. At the moment, there is not other option than using
+Qt4. This will likely change once the new Qt WebEngine starts supporting flash.
 
 - download **qt-opensource-windows-x86-vs2010-4.8.6.exe** from the [Qt archives](http://download.qt.io/archive/qt/4.8/4.8.6/)
 - install [Qt Creator](http://download.qt-project.org/official_releases/qtcreator/3.3/3.3.0/qt-creator-opensource-windows-x86-3.3.0.exe)
@@ -45,18 +55,18 @@ sudo apt-get install libkf5notifications-dev, libkf5globalaccel-dev
 
 - install the latest [Qt SDK](http://www.qt.io/download-open-source/)
 
-## Checking the installation
+## Compile and run MellowPlayer
 
 - Open QtCreator
 - Open MellowPlayer.pro from QtCreator (Open Project).
 - Build the application and make sure you can run if from the IDE before you start coding.
 - Open a terminal at the root of the source directory (you can do this right from within QtCreator):
 
-![Open a terminal](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/doc/_static/open-terminal.png)
+![Open a terminal](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/open-terminal.png)
 
 - type this command: ```python tools/devhelper.py``` and make sure you can see the following menu:
 
-![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/doc/_static/devhelper-menu.png)
+![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/devhelper-menu.png)
 
 - Bravo! You finished the setup!
 
