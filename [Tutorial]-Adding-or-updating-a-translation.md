@@ -2,7 +2,7 @@
 
 **We assume that you have [[a working development environment|[Tutorial]-Setting-up-a-development-environment]]!**
 
-## Adding a new translation
+## Add a new translation
 
 MellowPlayer is ready for internationalization, you just need to localize it for your own region/language. 
 
@@ -33,7 +33,7 @@ If your language is not in the above list, you will first need to add a new tran
 
    ![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/doc/_static/devhelper-translation-added.png)
 
-## Updating translations
+## Update translations
 
 The process for updating a translation is quite simple:
 
