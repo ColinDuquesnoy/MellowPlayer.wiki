@@ -31,7 +31,11 @@ Most GNU/Linux Desktop Environments have a MPRIS client interface that sits in t
 
 - Gnome:
 
-![MPRIS Plasma 5](https://github.com/ColinDuquesnoy/MellowPlayer/blob/master/docs/_static/mpris-player-gnome.png)
+![MPRIS Gnome](https://github.com/ColinDuquesnoy/MellowPlayer/blob/master/docs/_static/mpris-player-gnome.png)
+
+- Unity:
+
+![MPRIS Gnome](https://github.com/ColinDuquesnoy/MellowPlayer/blob/master/docs/_static/ubuntu_sound_menu.png)
 
 ## Switching streaming service
 
