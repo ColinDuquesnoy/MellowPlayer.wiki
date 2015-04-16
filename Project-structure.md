@@ -1,5 +1,7 @@
 ## Structure
 
+*The source code is located under the ``src`` directory.*
+
 The project is divided into 3 parts:
 
 - **app**: The application code which produce the MellowPlayer executable
@@ -16,6 +18,6 @@ When you're adding a new plugin to the application, all you need to know is the 
 
 The plugin system is based on Qt's [Plug & Paint Example](http://doc.qt.io/qt-5/qtwidgets-tools-plugandpaint-example.html). We choose to use static plugins instead of dynamic plugins (dll/shared object) to simplify both the deployment procedure and the documentation for adding new plugins.
 
-The [devhelper](https://github.com/ColinDuquesnoy/MellowPlayer/blob/master/devhelper.py) tool will help you add the needed files for adding a new plugin which builds and gets recoginzed by the application on the first build!
+The [devhelper](https://github.com/ColinDuquesnoy/MellowPlayer/blob/master/tools/devhelper.py) tool will help you to add the needed files for adding a new plugin that should compile fine and let you get started easily.
 
 #### [[Next: Coding guidelines >>|coding-guidelines]]
