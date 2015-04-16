@@ -2,7 +2,7 @@
 
 To add a new plugin, we're going to use the devhelper tool.
 
-1. Open a terminal at the root of the project and run ``python devhelper.py``
+1. Open a terminal at the root of the project and run ``python tools/devhelper.py``
 
 2. Select option **2** (``Add a new service plugin``)
 
