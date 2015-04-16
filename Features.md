@@ -7,5 +7,5 @@
    - [Soundcloud](http://www.soundclound.com)
 - System tray integration and notifications
 - Mpris2 support (GNU/Linux only)
-- Global shortcuts support (Media Keys or custom shortcut)
-- Plugin based application (you can extend the app or add support for new service by writing a plugin)
+- Hotkeys and media player keys support (through KGlobalAccel on KDE, Gnome Settings Daemon on other linux desktops and QxtGlobalShortcut anywhere else)
+- Plugin based application (you can extend the app or add support for new service by writing a (static) plugin)
