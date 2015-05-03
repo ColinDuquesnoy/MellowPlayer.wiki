@@ -45,10 +45,9 @@ sudo apt-get install libkf5notifications-dev, libkf5globalaccel-dev
 MellowPlayer does not work well with Qt5 on Windows. At the moment, there is not other option than using
 Qt4. This will likely change once the new Qt WebEngine starts supporting flash.
 
-- download **qt-opensource-windows-x86-vs2010-4.8.6.exe** from the [Qt archives](http://download.qt.io/archive/qt/4.8/4.8.6/)
-- install [Qt Creator](http://download.qt-project.org/official_releases/qtcreator/3.3/3.3.0/qt-creator-opensource-windows-x86-3.3.0.exe)
+- download and install the latest  [Qt SDK](http://www.qt.io/download-open-source/) (for Visual Studio 2010)
 - install Visual C++ 2010 Express.
-- [setup a kit](https://qt-project.org/doc/qtcreator-2.6/creator-targets.html) that will work with Qt 4.8.6
+- [setup a kit](https://qt-project.org/doc/qtcreator-2.6/creator-targets.html) that will work with Qt5.4.1 and MSVS 2010
 - download and install the latest version of [python](https://www.python.org/) (needed to run the devhelper tool)
 
 ### OS X
