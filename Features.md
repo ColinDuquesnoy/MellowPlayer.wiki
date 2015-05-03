@@ -1,7 +1,6 @@
 - Cross-platform (available on Windows, Mac OSX and GNU/Linux)
 - Support for the following web-based music streaming services:
-   - [Grooveshark](http://grooveshark.com/)
-   - [Grooveshark Mobile](http://html5.grooveshark.com/) (on GNU/Linux and OS X only)
+   - [Rdio](http://rdio.com/)
    - [Mixcloud](http://www.mixcloud.com/)
    - [Deezer](http://www.deezer.com/)
    - [Soundcloud](http://www.soundclound.com)
