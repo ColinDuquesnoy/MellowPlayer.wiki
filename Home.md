@@ -22,7 +22,7 @@ This wiki is divided in two parts:
 
 - [[About MellowPlayer|about-mellowplayer]]
 - [[Roadmap|roadmap]]
-- [[Project structure|project-structure]]
+- [[Architecture|architecture]]
 - [[Coding guidelines|coding-guidelines]]
 - [[Contributing|contributing]]
   - [[Setting up a development environment|[Tutorial]-Setting-up-a-development-environment]]
