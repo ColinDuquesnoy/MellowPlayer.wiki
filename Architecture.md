@@ -1,12 +1,8 @@
-[[_TOC_]]
-
 # Onion Architecture
 
 This architecture is inspired by the clean architecture described by Uncle Bob: https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html
 
 *The content of this page is very theorical and may change in the future to reflect the reality of the code.*
-
-
 
 The main objective of this architecture is separation of concerns. The most important rule to know about this architecture is that *source code dependencies* can only point *inwards*.
 
