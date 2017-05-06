@@ -1,12 +1,87 @@
-Our coding guidelines are a mix between the [Qt coding conventions](http://qt-project.org/wiki/Coding-Conventions) and the python [PEP8 guidlines](https://www.python.org/dev/peps/pep-0008/).
+# Code formatting
 
-Basically we follow the Qt naming convention (camelCase) but follow the PEP8 guidelines for white-spaces and indentation. For example there should not be any white-spaces arround the parenthesis of an ``if`` statement, the continuation indent is the same as the regular indent, we use an underscore to denote private variables (not required if the private variable name does not clash with a public method),...
+- Always indent with **4 spaces**
+- Always use UTF-8 encoding.
+- Put ``*`` and ``&`` by the variable rather than the type
 
-The following rules must be respected when submitting a pull request:
-- **NO TABS**, use **4 spaces** per indentation.
-- Documentation should be written in the headers, not in the source files!
-- There should never be more than one blank line between any line!
-- Text cannot exceed column 79.
-- There should be a separation mark between method implementations (in the source files): ```//---------------------------------------------------------```
+```cpp
+// Good 
+int* function(MyClass& myClass, int* result);
 
-#### [[Next: Contributing >>|contributing]]
+// Bad
+void function(MyClass &myClass, int *result);
+```
+
+- Put opening braces at the end of the line rather than on a new line
+
+```cpp
+// Good 
+int* function(MyClass& myClass, int* result)  {
+    // Blabla
+}
+// Bad
+void function(MyClass &myClass, int *result)
+{
+    // Blabla
+}
+```
+
+- When you derive from a base class, group any overriding functions in your header file together but don't use a labeled section/region. Use the **override** specifier on all these functions.
+- Avoid writing useless comments, comments are noise. If you need to write a comment, prefer extracting the block of code you want to comment to a new function with a descriptive name.
+- Don't put formatting lines (``-------------------------------------------``) to separate regions, a blank line is more than enough.
+- Function declaration order should match function definition order.
+- Don't use else after return. So use:
+
+```cpp
+  if (foo)
+    return 1;
+  return 2;
+```
+instead of:
+```cpp
+  if (foo)
+    return 1;
+  else
+    return 2;
+```
+
+# Naming conventions
+
+* LCC = lowerCamelCase; UCC=UpperCamelCase *
+
+- Files and directories should use UCC, except for the root directories which must use lowercase.
+- Class names should use UCC
+- Namespaces  should use UCC
+- Binaries should use UCC with the following format: ``MellowPlayer.LayerName``, e.g.: ``MellowPlayer.UseCases``.
+- Function and properties should use LCC
+- Private/protected members use LCC, e.g. ``myPrivateMember``
+
+# Namespaces
+
+The base namespace is "MellowPlayer". Use a second namespace based on the layer where you add the code, e.g. ``MellowPlayer::Entities``, ``MellowPlayer::UseCases``.
+
+Do not indent nested namespaces. Use the namespace helper macros defined in "Common/Macros":
+
+```cpp
+BEGIN_MELLOWPLAYER_NAMESPACE(UseCases)
+END_MELLOWPLAYER_NAMESPACE
+
+USE_MELLOWPLAYER_NAMESPACE(UseCases)
+```
+
+# Headers 
+
+Don't use #ifdef include guards, use **#pragma once**.
+
+Headers should be as clean as possible, don't clutter them with license headers, region delimiters and the likes.
+
+# Object ownership and calling conventions
+
+Always prefer passing by reference instead of by pointer.
+
+When functions need to take objects as parameters, use the following conventions. *Here we refer to the parameter type as T and name as t.*
+
+If the function does not modify t's ownership, declare the param as T&. The caller is expected to ensure t stays alive as long as necessary, generally through the duration of the call.
+
+Only use smart pointer (std::shared_ptr and std::unique_ptr) if the function modify t's ownership. Use const std::shared_ptr<T>& to pass a shared_ptr and std::unique_ptr<T>& for unique_ptr.
+
