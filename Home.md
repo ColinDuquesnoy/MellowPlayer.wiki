@@ -1,5 +1,3 @@
-![MellowPlayer](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/banner.png)
-
 ## Welcome!
 
 Welcome to MellowPlayer, the cross-platform cloud music player!
