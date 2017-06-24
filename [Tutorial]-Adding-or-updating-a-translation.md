@@ -1,5 +1,7 @@
 *This tutorial is meant for both developers and non-developers*
 
+**THIS PAGE IS OUTDATED, it will be fixed when we'll work on issue [#52](https://github.com/ColinDuquesnoy/MellowPlayer/issues/52)
+
 **We assume that you have [[a working development environment|[Tutorial]-Setting-up-a-development-environment]]!**
 
 ## Add a new translation
