@@ -1,25 +1,9 @@
 ## Welcome!
 
-Welcome to MellowPlayer, the cross-platform cloud music player!
+Welcome to MellowPlayer wiki. This wiki is intended for developers. We share some architecture decisions, the coding guidelines and anything useful for a develop to start contributing to MellowPlayer.
 
 ## Content
 
-This wiki is divided in two parts:
-
-### User documentation
-
-- [[Installation|installation]]
-  - [[GNU/Linux|installation#gnulinux]]
-  - [[OS X|installation#os-x]]
-  - [[Windows|installation#windows]]
-- [[Features|features]]
-- [[Getting started|getting-started]]
-- [[FAQ & Known Issues|faq-&-known-issues]]
-
-### Developer documentation
-
-- [[About MellowPlayer|about-mellowplayer]]
-- [[Roadmap|roadmap]]
 - [[Architecture|architecture]]
 - [[Coding guidelines|coding-guidelines]]
 - [[Contributing|contributing]]
