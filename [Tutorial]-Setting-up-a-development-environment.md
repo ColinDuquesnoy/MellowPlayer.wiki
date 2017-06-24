@@ -13,9 +13,9 @@
 
 #### General instructions
 
-Install **qt5**, **qt5-tools** and **qtcreator**. The exact package names will likely vary depending on the distribution.
+Install **qt5**, **qt5-tools** **qt5-qtquickcontrols2** and **qtcreator**. The exact package names will likely vary depending on the distribution.
 
-For KDE Sc or Plasma5, you'll also need to install: ``KNotifications`` and ``KGlobalAccel``.
+For GNU/Linux, you might also need ``libnotify`` development package.
 
 #### KaOS/ArchLinux
 
