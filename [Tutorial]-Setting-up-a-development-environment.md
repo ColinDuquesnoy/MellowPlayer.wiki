@@ -3,7 +3,6 @@
 - [[Install the needed tools|[Tutorial]-Setting-up-a-development-environment#install-the-needed-tools]]
   - [[GNU/Linux|[Tutorial]-Setting-up-a-development-environment#gnulinux]]
   - [[Windows|[Tutorial]-Setting-up-a-development-environment#windows]]
-  - [[OS X|[Tutorial]-Setting-up-a-development-environment#osx]]
 - [[Compile and run|[Tutorial]-Setting-up-a-development-environment#compile-and-run]]
 
 
