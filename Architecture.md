@@ -1,10 +1,10 @@
 # Onion Architecture
 
-This architecture is a overly simplified version of the the [clean architecture](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html) described by Uncle Bob.
+This architecture is an overly simplified version of the the [clean architecture](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html) described by Uncle Bob.
 
 *The content of this page is very theorical and may change in the future to reflect the reality of the code.*
 
-The main objective of this architecture is separation of concerns. The most important rule to know about this architecture is that *source code dependencies* can only point *inwards*. 
+The main objective of this architecture is separation of concerns. The most important rule to know about this architecture is that **source code dependencies** can only point **inwards**. 
 
 **MellowPlayer developers should strive to respect the** [SOLID Principles](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)).
 
@@ -12,17 +12,23 @@ The main objective of this architecture is separation of concerns. The most impo
 
 Application layer is business layer of the application. 
 
-This layer contains some business objects directly usable by the Infrastructure and Presentation layers. It also define a series of interface that are either implemented in the Infrastructure or Presentation layers. The idea is that details depends upon abstractions and not the inverse. 
+This layer contains some business objects directly usable by the Infrastructure and Presentation layers. 
 
-Not file system calls, not network calls in this layer.
+It also defines a series of interfaces that are either implemented in the Infrastructure or the Presentation layers. The idea is that details should depend upon abstractions and not the inverse. 
+
+**No file system calls, no network oparations and NO MULTITHREAD in this layer**. All classes should be unit tested (using mocks to avoid any system call in the unit tests).
 
 ## Presentation
 
-This layer will wholly contain the MVC architecture of a GUI. The Models, Views, and Controllers all belong in here.
+This layer mainly contains the UI elements of the application. We use a mix of MVVM pattern and Qt Model/View patterns. ModelView is simply named Views. ViewModels expose different propertiers to the view and allow the view to call into business logic. There are a series of Models which are based on QAbstractItemModel to feed the various list views of the application.
+
+Views should be tested using QtTests module for QML (this is not the case at the moment). ViewModels and Models can be unit tested as they know nothing about views and do not need a qml runtime to work. 
 
 ## Infrastructure
 
 This layer contains code related to the infrastructure. Code that need to access the file system, a db or the network should be located here. Multi-threaded operations should be performed here, we don't want to have any mutex/locks in the inner layers.
+
+This layer is mainly tested using integration tests.
 
 # Code structure
 
@@ -39,11 +45,8 @@ This layer contains code related to the infrastructure. Code that need to access
 
 The ``lib`` and `` tests`` directories are organised in the same way, there is one subdirectory per static library.
 
-- Entities
 - Infrastructure
 - Presentation
-- UseCases
+- Application
 
-The lib directory has an additional subdirectory: ``Common``. That directory contains common headers (macros,...).
-There is only one test executable but tests cases for a specific layer should be put in the corresponding subdirectory.
-
+There is a different test executable but for each kind of tests (Unit tests, Integration tests).
