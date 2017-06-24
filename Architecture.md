@@ -10,11 +10,7 @@ The main objective of this architecture is separation of concerns. The most impo
 
 ## Application
 
-Application layer is business layer of the application. 
-
-This layer contains some business objects directly usable by the Infrastructure and Presentation layers. 
-
-It also defines a series of interfaces that are either implemented in the Infrastructure or the Presentation layers. The idea is that details should depend upon abstractions and not the inverse. 
+This layer contains some business objects directly usable by the Infrastructure and Presentation layers and defines a series of interfaces that are either implemented in the Infrastructure or the Presentation layers. The idea is that details should depend upon abstractions and not the inverse. 
 
 **No file system calls, no network oparations and NO MULTITHREAD in this layer**. All classes should be unit tested (using mocks to avoid any system call in the unit tests).
 
