@@ -6,7 +6,7 @@ This architecture is a overly simplified version of the the clean architecture d
 
 The main objective of this architecture is separation of concerns. The most important rule to know about this architecture is that *source code dependencies* can only point *inwards*. 
 
-MellowPlayer developers should strive to respect the [SOLID Principles](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)).
+**MellowPlayer developers should strive to respect the **[SOLID Principles](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)).
 
 ## Application
 
