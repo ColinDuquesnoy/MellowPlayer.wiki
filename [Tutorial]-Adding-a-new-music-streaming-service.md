@@ -1,3 +1,6 @@
+
+**THIS PAGE IS OUTDATED, it will be fixed when we'll work on issue** [#38](https://github.com/ColinDuquesnoy/MellowPlayer/issues/38)
+
 ## Setup
 
 To add a new plugin, we're going to use the devhelper tool.
