@@ -1,6 +1,6 @@
 # Onion Architecture
 
-This architecture is a overly simplified version of the the clean architecture described by Uncle Bob: https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html
+This architecture is a overly simplified version of the the [clean architecture](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html) described by Uncle Bob.
 
 *The content of this page is very theorical and may change in the future to reflect the reality of the code.*
 
