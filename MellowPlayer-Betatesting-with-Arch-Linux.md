@@ -6,57 +6,58 @@ For testing, we have created a simple script with which you can test with Arch L
 The script downloads all needed files automatically and creates MellowPlayer automatically.
 If you find a bug while testing MellowPlayer, you can report it, https://github.com/ColinDuquesnoy/MellowPlayer/issues .
 
-`#!/usr/bin/env bash`
-`#-----------------------------------------------------------------------------`
-`#`
-`# This file is part of MellowPlayer.`
-`#`
-`# MellowPlayer is free software: you can redistribute it and/or modify`
-`# it under the terms of the GNU General Public License as published by`
-`# the Free Software Foundation, either version 3 of the License, or`
-`# (at your option) any later version.`
-`#`
-`# MellowPlayer is distributed in the hope that it will be useful,`
-`# but WITHOUT ANY WARRANTY; without even the implied warranty of`
-`# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the`
-`# GNU General Public License for more details.`
-`#`
-`# You should have received a copy of the GNU General Public License`
-`# along with MellowPlayer.  If not, see <http://www.gnu.org/licenses/>.`
-`#`
-`#-----------------------------------------------------------------------------`
-`# author: ZeroDot1 https://github.com/ZeroDot1 , Colin Duquesnoy https://github.com/ColinDuquesnoy`
-`# author website: http://basic1.moy.su/ , https://github.com/ColinDuquesnoy`
-`# version: 1.8`
-`# date time: 22.07.2017 14:45`
-`#-----------------------------------------------------------------------------`
-`tput setaf 2`
-`echo 'Script to beta test MellowPlayer with Arch Linux/AntergOS'`
-`echo '-----------------------------------------------------------------------------'`
-`read -rsp $'Delete old build [$HOME/MellowPlayer-develop]. Press any key or wait 5 seconds to continue...\n' -n 1 -t 5;`
-`rm -rf MellowPlayer-develop`
-`read -rsp $'MellowPlayer Testbuild for Arch Linux. This action can take a few moments to complete. Press any key or wait 5 seconds to continue...\n' -n 1 -t 5;`
-`echo 'Create Working Folder [./MellowPlayer-develop]'`
-`mkdir MellowPlayer-develop && pushd MellowPlayer-develop`
-`echo 'Download [ColinDuquesnoy/MellowPlayer/archive/develop.zip] . . . . .' `
-`tput sgr0`
-`wget --no-check-certificate https://github.com/ColinDuquesnoy/MellowPlayer/archive/develop.zip`
-`tput setaf 2`
-`echo 'Unzip [develop.zip to $HOME/MellowPlayer-develop/MellowPlayer-develop] and Make'`
-`unzip develop.zip`
-`pushd MellowPlayer-develop`
-`echo 'Compile in release mode . . . .'`
-`sleep 1s`
-`tput sgr0`
-`cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr`
-`make`
-`tput setaf 2`
-`popd`
-`popd`
-`echo 'Run MellowPlayer . . . have fun!'`
-`sleep 2s`
-`MellowPlayer-develop/MellowPlayer-develop/src/MellowPlayer --log-level 1`
-
+```bash
+#!/usr/bin/env bash
+#-----------------------------------------------------------------------------
+#
+# This file is part of MellowPlayer.
+#
+# MellowPlayer is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# MellowPlayer is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with MellowPlayer.  If not, see <http://www.gnu.org/licenses/>.
+#
+#-----------------------------------------------------------------------------
+# author: ZeroDot1 https://github.com/ZeroDot1 , Colin Duquesnoy https://github.com/ColinDuquesnoy
+# author website: http://basic1.moy.su/ , https://github.com/ColinDuquesnoy
+# version: 1.8
+# date time: 22.07.2017 14:45
+#-----------------------------------------------------------------------------
+tput setaf 2
+echo 'Script to beta test MellowPlayer with Arch Linux/AntergOS'
+echo '-----------------------------------------------------------------------------'
+read -rsp $'Delete old build [$HOME/MellowPlayer-develop]. Press any key or wait 5 seconds to continue...\n' -n 1 -t 5;
+rm -rf MellowPlayer-develop
+read -rsp $'MellowPlayer Testbuild for Arch Linux. This action can take a few moments to complete. Press any key or wait 5 seconds to continue...\n' -n 1 -t 5;
+echo 'Create Working Folder [./MellowPlayer-develop]'
+mkdir MellowPlayer-develop && pushd MellowPlayer-develop
+echo 'Download [ColinDuquesnoy/MellowPlayer/archive/develop.zip] . . . . .' 
+tput sgr0
+wget --no-check-certificate https://github.com/ColinDuquesnoy/MellowPlayer/archive/develop.zip
+tput setaf 2
+echo 'Unzip [develop.zip to $HOME/MellowPlayer-develop/MellowPlayer-develop] and Make'
+unzip develop.zip
+pushd MellowPlayer-develop
+echo 'Compile in release mode . . . .'
+sleep 1s
+tput sgr0
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+make
+tput setaf 2
+popd
+popd
+echo 'Run MellowPlayer . . . have fun!'
+sleep 2s
+MellowPlayer-develop/MellowPlayer-develop/src/MellowPlayer --log-level 1
+```
 
 
 ### ### Thanks to Colin Duquesnoy
