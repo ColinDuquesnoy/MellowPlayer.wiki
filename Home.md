@@ -10,3 +10,4 @@ Welcome to MellowPlayer wiki. This wiki is intended for developers. We share som
   - [[Setting up a development environment|[Tutorial]-Setting-up-a-development-environment]]
   - [[Adding or updating a translation |[Tutorial]-Adding-or-updating-a-translation]]
   - [[Adding a new music streaming service|[Tutorial]-Adding-a-new-music-streaming-service]]
+  - [[MellowPlayer Betatesting with Arch Linux|[Testing]-MellowPlayer Betatesting with Arch Linux]]
