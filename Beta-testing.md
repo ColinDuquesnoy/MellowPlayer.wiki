@@ -1,6 +1,6 @@
 # Beta testing
 
-If you find a bug while testing MellowPlayer, please [report it](https://github.com/ColinDuquesnoy/MellowPlayer/issues/news).
+If you find a bug while testing MellowPlayer, please [report it](https://github.com/ColinDuquesnoy/MellowPlayer/issues/new).
 
 
 ## Official Release
