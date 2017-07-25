@@ -6,6 +6,14 @@ For testing, we have created a simple script with which you can test with Arch L
 The script downloads all needed files automatically and creates MellowPlayer automatically.
 If you find a bug while testing MellowPlayer, you can report it, https://github.com/ColinDuquesnoy/MellowPlayer/issues .
 
+The following packages are required for testing MellowPlayer.
+```bash
+base-devel qt5-quickcontrols2 qt5-quickcontrols qt5-graphicaleffects qt5-webengine qt5-svg cmake git xorg-server-xvfb libnotify
+``` 
+You can use the following script to install the packages.
+https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/develop/scripts/env-setup/linux/archlinux-env-setup.sh
+
+## The betatest script
 ```bash
 #!/usr/bin/env bash
 #-----------------------------------------------------------------------------
