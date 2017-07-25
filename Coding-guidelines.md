@@ -1,3 +1,5 @@
+**THIS PAGE IS OUTDATED**
+
 # Code formatting
 
 - Always indent with **4 spaces**
