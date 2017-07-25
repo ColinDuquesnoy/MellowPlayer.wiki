@@ -4,4 +4,4 @@
   - [[Setting up a development environment|[Tutorial]-Setting-up-a-development-environment]]
   - [[Adding or updating a translation |[Tutorial]-Adding-or-updating-a-translation]]
   - [[Adding a new music streaming service|[Tutorial]-Adding-a-new-music-streaming-service]]
-  - [[MellowPlayer Betatesting with Arch Linux|[Testing]-MellowPlayer Betatesting with Arch Linux]]
+  - [[Beta testing|Beta-testing]]
