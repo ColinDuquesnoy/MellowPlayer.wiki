@@ -1,19 +1,42 @@
-# MellowPlayer Betatesting with Arch Linux
+# Beta testing
 
-## _This wiki page is only for beta testers and experienced users._
+If you find a bug while testing MellowPlayer, please [report it](https://github.com/ColinDuquesnoy/MellowPlayer/issues/news).
 
-For testing, we have created a simple script with which you can test with Arch Linux Mellowplayer with the current changes. 
-The script downloads all needed files automatically and creates MellowPlayer automatically.
-If you find a bug while testing MellowPlayer, you can report it, https://github.com/ColinDuquesnoy/MellowPlayer/issues .
+
+## Official Release
+
+You can easily download the latest development snapshot from the [Continuous](https://github.com/ColinDuquesnoy/MellowPlayer/releases/tag/Continuous) release. 
+
+The release contains:
+- a Windows Installer
+- a Mac OSX Dmg archive 
+- GNU/Linux AppImage
+
+## From sources
+
+_This section is meant only for experienced users._
+
+If the provided release does not suit you (e.g. because your favorite streaming service require a version of QtWebEngine built with proprietary codecs enabled), you can build MellowPlayer from sources using your own qt version if needed.
+
+### Archlinux
+
+#### Install dependencies
 
 The following packages are required for testing MellowPlayer.
+
 ```bash
 base-devel qt5-quickcontrols2 qt5-quickcontrols qt5-graphicaleffects qt5-webengine qt5-svg cmake git xorg-server-xvfb libnotify
 ``` 
-You can use the following script to install the packages.
-https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/develop/scripts/env-setup/linux/archlinux-env-setup.sh
 
-## The betatest script
+You can use this [script](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/develop/scripts/env-setup/linux/archlinux-env-setup.sh
+) to install all needed dependencies.
+
+#### Download and build MellowPlayer
+
+For testing, we have created a simple script that you can use to test the latest development version on ArchLinux.
+
+The script automatically downloads all needed files and build the MellowPlayer application.
+
 ```bash
 #!/usr/bin/env bash
 #-----------------------------------------------------------------------------
@@ -66,6 +89,3 @@ echo 'Run MellowPlayer . . . have fun!'
 sleep 2s
 MellowPlayer-develop/MellowPlayer-develop/src/MellowPlayer --log-level 1
 ```
-
-
-### ### Thanks to Colin Duquesnoy
