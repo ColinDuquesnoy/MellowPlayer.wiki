@@ -59,22 +59,27 @@ The script automatically downloads all needed files and build the MellowPlayer a
 #-----------------------------------------------------------------------------
 # author: ZeroDot1 https://github.com/ZeroDot1 , Colin Duquesnoy https://github.com/ColinDuquesnoy
 # author website: http://basic1.moy.su/ , https://github.com/ColinDuquesnoy
-# version: 1.8
-# date time: 22.07.2017 14:45
+# version: 2.0
+# date time: 26.07.2017 21:19
 #-----------------------------------------------------------------------------
+clear
 tput setaf 2
-echo 'Script to beta test MellowPlayer with Arch Linux/AntergOS'
-echo '-----------------------------------------------------------------------------'
-read -rsp $'Delete old build [$HOME/MellowPlayer-develop]. Press any key or wait 5 seconds to continue...\n' -n 1 -t 5;
+echo '##############################################################################'
+echo '# Script to beta test MellowPlayer with Archlinux/AntergOS                   #'
+echo '# ************************************************************************** #'
+echo '# https://github.com/ColinDuquesnoy/MellowPlayer/wiki/Beta-testing#archlinux #'
+echo '##############################################################################'
+sleep 2s
+read -rsp $'Delete old MellowPlayer BETA build [$HOME/MellowPlayer-develop]. Press any key or wait 5 seconds to continue...\n' -n 1 -t 5;
 rm -rf MellowPlayer-develop
 read -rsp $'MellowPlayer Testbuild for Arch Linux. This action can take a few moments to complete. Press any key or wait 5 seconds to continue...\n' -n 1 -t 5;
 echo 'Create Working Folder [./MellowPlayer-develop]'
 mkdir MellowPlayer-develop && pushd MellowPlayer-develop
 echo 'Download [ColinDuquesnoy/MellowPlayer/archive/develop.zip] . . . . .' 
 tput sgr0
-wget --no-check-certificate https://github.com/ColinDuquesnoy/MellowPlayer/archive/develop.zip
+wget --verbose --referer=https://github.com/ -t 20 --no-check-certificate https://github.com/ColinDuquesnoy/MellowPlayer/archive/develop.zip
 tput setaf 2
-echo 'Unzip [develop.zip to $HOME/MellowPlayer-develop/MellowPlayer-develop] and Make'
+echo 'Unzip [develop.zip to $HOME/MellowPlayer-develop/MellowPlayer-develop] and Make [This action can take a few moments to complete]'
 unzip develop.zip
 pushd MellowPlayer-develop
 echo 'Compile in release mode . . . .'
