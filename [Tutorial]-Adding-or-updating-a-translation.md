@@ -1,6 +1,6 @@
 *This tutorial is meant for both developers and non-developers*
 
-**TODO: Document transifex process and maybe deprecate below informations.
+**TODO: Document transifex process and maybe deprecate below informations.**
 
 ## Add a new translation
 
