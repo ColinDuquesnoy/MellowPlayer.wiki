@@ -1,7 +1,5 @@
 *This tutorial is meant for both developers and non-developers*
 
-**TODO: Document transifex process and maybe deprecate below informations.**
-
 ## Add a new translation
 
 MellowPlayer translations are hosted on transifex: https://www.transifex.com/colinduquesnoy/mellowplayer/
@@ -16,6 +14,8 @@ MellowPlayer translations are hosted on transifex: https://www.transifex.com/col
 
 This section is intended for project owner as reminder.
 
-Run cmake with -DUPDATE_TRANSLATIONS to create new translations and update existing translations.
+- tx pull -a
+- cmake -DUPDATE_TRANSLATIONS=ON
+- commit + push
 
 #### [[Next: Adding a new music streaming service >>|[Tutorial]-Adding-a-new-music-streaming-service]]
