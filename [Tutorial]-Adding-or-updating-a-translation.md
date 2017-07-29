@@ -4,35 +4,13 @@
 
 ## Add a new translation
 
-MellowPlayer is ready for internationalization, you just need to localize it for your own region/language. 
+MellowPlayer translations are hosted on transifex: https://www.transifex.com/colinduquesnoy/mellowplayer/
 
-Currently MellowPlayer has been localised to:
-  - french (fr)
+- Create an account at transifex
+- Go to the project's homepage and click on the "Join the team" button
+- If the language you want to work on does not exists yet, send us a language request. Once the request has been accepted, a new translation file for the requested language will be created automatically by transifex.
+- To actually start translating, go to the project's home page on transifex and click on the translate button. This will open the translator tool where you can choose the resource and the language you want to work on.
 
-If your language is not in the above list, you will first need to add a new translation. To do that, follow the next steps:
-
-1. Open src/languages/Languages.cmake in a text editor
-
-2. Add a line for your language. For example, to add a german translation, you would need to add ``languages/MellowPlayer_de.ts``.
-
-Before:
-
-```cmake
-set(TS_FILES
-    languages/MellowPlayer_en.ts
-    languages/MellowPlayer_fr.ts)
-```
-
-After:
-
-```cmake
-set(TS_FILES
-    languages/MellowPlayer_de.ts
-    languages/MellowPlayer_en.ts
-    languages/MellowPlayer_fr.ts)
-```
-
-3. Build MellowPlayer with the cmake option -DUPDATE_TRANSLATIONS or open a pull request so that the author can generate the translation files.
 
 ## Update translations
 
