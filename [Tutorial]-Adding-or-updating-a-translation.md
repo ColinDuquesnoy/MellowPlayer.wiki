@@ -1,8 +1,6 @@
 *This tutorial is meant for both developers and non-developers*
 
-**THIS PAGE IS OUTDATED, it will be fixed when we'll work on issue** [#52](https://github.com/ColinDuquesnoy/MellowPlayer/issues/52)
-
-**We assume that you have [[a working development environment|[Tutorial]-Setting-up-a-development-environment]]!**
+**TODO: Document transifex process and maybe deprecate below informations.
 
 ## Add a new translation
 
@@ -13,48 +11,33 @@ Currently MellowPlayer has been localised to:
 
 If your language is not in the above list, you will first need to add a new translation. To do that, follow the next steps:
 
-1. Open the project in QtCreator
+1. Open src/languages/Languages.cmake in a text editor
 
-2. Open a terminal
+2. Add a line for your language. For example, to add a german translation, you would need to add ``languages/MellowPlayer_de.ts``.
 
-   ![Open a terminal](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/open-terminal.png)
+Before:
 
-3. Type ``python tools/devhelper.py``
+```cmake
+set(TS_FILES
+    languages/MellowPlayer_en.ts
+    languages/MellowPlayer_fr.ts)
+```
 
-   ![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/devhelper-menu.png)
+After:
 
-4. Select option number **3**
+```cmake
+set(TS_FILES
+    languages/MellowPlayer_de.ts
+    languages/MellowPlayer_en.ts
+    languages/MellowPlayer_fr.ts)
+```
 
-   ![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/devhelper-translation-choice.png)
-
-5. Specify the language code for the translation to add
-
-   ![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/devhelper-translation-code.png)
-
-6. And voilà, the new translation file has been added to the project. You can now start translating the application!
-
-   ![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/devhelper-translation-added.png)
+3. Build MellowPlayer with the cmake option -DUPDATE_TRANSLATIONS or open a pull request so that the author can generate the translation files.
 
 ## Update translations
 
-The process for updating a translation is quite simple:
+This section is intended for project owner as reminder.
 
-1. open ``app/translations/mellowplayer_xx.ts`` in **QtLinguist** (where xx is the language code, e.g. fr, en,...)
-
-   ![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/linguist.png)
-
-   On the left, you can see a list of the various string context. Each context contains a series
-   of string that need to be translated. To translate a string, type some text in the translation
-   text box and when you're done, mark the item as done (using the green mark)
-
-   ![devhelper.py](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/master/docs/_static/linguist-states.png)
-
-2. translate every string, save your work and exit Qt Linguist
-
-3. open the project in **QtCreator**
-
-4. run **qmake**
-
-5. build and run the application to see the results of your work!
+Run cmake with -DUPDATE_TRANSLATIONS to create new translations and update existing translations.
 
 #### [[Next: Adding a new music streaming service >>|[Tutorial]-Adding-a-new-music-streaming-service]]
