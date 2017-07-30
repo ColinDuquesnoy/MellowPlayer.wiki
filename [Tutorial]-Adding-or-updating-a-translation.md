@@ -1,6 +1,6 @@
 *This tutorial is meant for both developers and non-developers*
 
-## Add a new translation
+## Adding a new translation
 
 MellowPlayer translations are hosted on transifex: https://www.transifex.com/colinduquesnoy/mellowplayer/
 
@@ -19,16 +19,22 @@ MellowPlayer translations are hosted on transifex: https://www.transifex.com/col
 
 ## Update translations
 
-This section is intended for project owner as reminder.
+This section is reminder for the project owner, contributors do need to run the below steps.
 
 ### Update translation source
 
-``src/MellowPlayer_en.ts`` is the source for all translations. To update it, 
+``src/MellowPlayer_en.ts`` is the source for all translations. 
+
+Update procedure:
 
 1. run cmake with ``-DUPDATE_TRANSLATIONS=ON``
 2. push source to transifex will update all translations: ``tx push -s``
 
 ### Integrate translations from contributors from transifex
+
+The work made by contributors on transifex needs to be pulled into the github repo.
+
+Pull procedure:
 
 1. ``tx pull -a``
 2. build MellowPlayer to generate qm files
