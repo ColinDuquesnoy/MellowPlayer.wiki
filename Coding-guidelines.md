@@ -1,3 +1,11 @@
+# General Principles
+
+We try to follow these principles:
+
+- [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design))
+- [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
+- [KISS](https://en.wikipedia.org/wiki/Principe_KISS) and [YAGNI](https://en.wikipedia.org/wiki/YAGNI)
+
 # Code formatting
 
 - Always indent with **4 spaces**
@@ -125,11 +133,5 @@ Headers should be as clean as possible, don't clutter them with license headers,
 
 # Object ownership and calling conventions
 
-Always prefer passing by reference instead of by pointer.
-
-When functions need to take objects as parameters, use the following conventions. *Here we refer to the parameter type as T and name as t.*
-
-If the function does not modify t's ownership, declare the param as ```T&```. The caller is expected to ensure t stays alive as long as necessary, generally through the duration of the call.
-
-Only use smart pointer (std::shared_ptr and std::unique_ptr) if the function modify t's ownership. Use ```const std::shared_ptr<T>&``` to pass a shared_ptr and ```std::unique_ptr<T>&``` for unique_ptr.
+Always prefer passing by reference instead of by pointer. Follow the [boost::di semantics](http://boost-experimental.github.io/di/tutorial/#3-basic-decide-the-life-times) when you're dealing with automatically injected dependencies.
 
