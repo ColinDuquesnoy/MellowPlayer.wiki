@@ -4,7 +4,7 @@ We try to follow these principles:
 
 - [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design))
 - [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
-- [KISS](https://en.wikipedia.org/wiki/Principe_KISS) and [YAGNI](https://en.wikipedia.org/wiki/YAGNI)
+- [KISS](https://en.wikipedia.org/wiki/KISS_principle) and [YAGNI](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)
 
 # Code formatting
 
