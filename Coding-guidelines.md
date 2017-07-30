@@ -1,6 +1,6 @@
 # General Principles
 
-We try to follow these principles:
+We try to follow the below principles:
 
 - [SOLID](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design))
 - [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
