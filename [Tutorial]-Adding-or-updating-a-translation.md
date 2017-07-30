@@ -21,8 +21,17 @@ MellowPlayer translations are hosted on transifex: https://www.transifex.com/col
 
 This section is intended for project owner as reminder.
 
-- tx pull -a
-- cmake -DUPDATE_TRANSLATIONS=ON
-- commit + push
+### Update translation source
+
+``src/MellowPlayer_en.ts`` is the source for all translations. To update it, 
+
+1. run cmake with ``-DUPDATE_TRANSLATIONS=ON``
+2. push source to transifex will update all translations: ``tx push -s``
+
+### Integrate translations from contributors from transifex
+
+1. ``tx pull -a``
+2. build MellowPlayer to generate qm files
+3. push to github
 
 #### [[Next: Adding a new music streaming service >>|[Tutorial]-Adding-a-new-music-streaming-service]]
