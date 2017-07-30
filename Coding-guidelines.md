@@ -1,5 +1,3 @@
-**THIS PAGE IS OUTDATED**
-
 # Code formatting
 
 - Always indent with **4 spaces**
@@ -14,19 +12,64 @@ int* function(MyClass& myClass, int* result);
 void function(MyClass &myClass, int *result);
 ```
 
-- Put opening braces at the end of the line rather than on a new line
+- Put opening braces of namespaces, classes and functions at the beginning of the next line
 
 ```cpp
 // Good 
-int* function(MyClass& myClass, int* result)  {
-    // Blabla
+namespace MellowPlayer::Application
+{
+    class MyClass : public QObject
+    { 
+        Q_OBJECT
+    public:
+        int* function(MyClass& myClass, int* result)  
+        {
+            // Blabla
+        }
+    };
 }
+// Bad
+namespace MellowPlayer::Application {
+    class MyClass : public QObject { 
+        Q_OBJECT
+    public:
+        void function(MyClass &myClass, int *result) {
+            // Blabla
+        }
+    };
+}
+```
+
+- Put all other braces (if, switch, for, lambda,...) at the end of the line:
+
+```cpp
+// Good 
+
+int* function(MyClass& myClass, int* result)  
+{
+   if (foo) {
+       for(auto& bar: myClass.bars()) {
+
+       }
+   }
+   myClass->filter([&](QVariant& data) {
+      qDebug() << data; 
+   });
+}
+
 // Bad
 void function(MyClass &myClass, int *result)
 {
-    // Blabla
+   if (foo) 
+   {
+       for(auto& bar: myClass.bars()) 
+       {
+
+       }
+   }
 }
 ```
+
 
 - When you derive from a base class, group any overriding functions in your header file together but don't use a labeled section/region. Use the **override** specifier on all these functions.
 - Avoid writing useless comments, comments are noise. If you need to write a comment, prefer extracting the block of code you want to comment to a new function with a descriptive name.
