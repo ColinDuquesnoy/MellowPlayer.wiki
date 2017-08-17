@@ -25,7 +25,7 @@ If the provided release does not suit you (e.g. because your favorite streaming 
 The following packages are required for testing MellowPlayer.
 
 ```bash
-base-devel qt5-quickcontrols2 qt5-quickcontrols qt5-graphicaleffects qt5-webengine qt5-svg cmake git xorg-server-xvfb libnotify
+base-devel qt5-quickcontrols2 qt5-quickcontrols qt5-graphicaleffects qt5-webengine qt5-translations qt5-svg cmake git xorg-server-xvfb libnotify
 ``` 
 
 You can use this [script](https://raw.githubusercontent.com/ColinDuquesnoy/MellowPlayer/develop/scripts/env-setup/linux/archlinux-env-setup.sh
