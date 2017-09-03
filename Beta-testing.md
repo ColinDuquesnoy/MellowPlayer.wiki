@@ -58,14 +58,14 @@ The script automatically downloads all needed files and build the MellowPlayer a
 #
 #-----------------------------------------------------------------------------
 # author: ZeroDot1 https://github.com/ZeroDot1 , Colin Duquesnoy https://github.com/ColinDuquesnoy
-# author website: http://basic1.moy.su/ , https://github.com/ColinDuquesnoy
-# version: 2.0
-# date time: 26.07.2017 21:19
+# author website: https://goo.gl/k3nTZn , https://github.com/ColinDuquesnoy
+# version: 2.1
+# date time: 03.09.2017 21:19
 #-----------------------------------------------------------------------------
 clear
 tput setaf 2
 echo '##############################################################################'
-echo '# Script to beta test MellowPlayer with Archlinux/AntergOS                   #'
+echo '# Script to beta test MellowPlayer with Archlinux/AntergOS/Manjaro           #'
 echo '# ************************************************************************** #'
 echo '# https://github.com/ColinDuquesnoy/MellowPlayer/wiki/Beta-testing#archlinux #'
 echo '##############################################################################'
@@ -85,12 +85,14 @@ pushd MellowPlayer-develop
 echo 'Compile in release mode . . . .'
 sleep 1s
 tput sgr0
-cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib
 make
 tput setaf 2
 popd
 popd
 echo 'Run MellowPlayer . . . have fun!'
+echo 'If you find a bug while testing MellowPlayer, please report it.'
+echo 'https://github.com/ColinDuquesnoy/MellowPlayer/issues'
 sleep 2s
 MellowPlayer-develop/MellowPlayer-develop/src/MellowPlayer --log-level 1
 ```
