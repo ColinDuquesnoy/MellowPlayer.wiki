@@ -18,6 +18,31 @@ _This section is meant only for experienced users._
 
 If the provided release does not suit you (e.g. because your favorite streaming service require a version of QtWebEngine built with proprietary codecs enabled), you can build MellowPlayer from sources using your own qt version if needed.
 
+### Ubuntu 17.10
+
+#### Install dependencies
+
+```bash
+sudo apt-get install build-essential git cmake qtbase5-dev qtdeclarative5-dev qtwebengine5-dev qtquickcontrols2-5-dev qtpositioning5-dev qtbase5-private-dev qtdeclarative5-qtquick2-plugin qml-module-qtquick-* qml-module-qtwebengine libqt5svg5-dev qttools5-dev-tools qttranslations5-l10n libnotify-dev qml-module-qt-labs-platform qtdeclarative5-models-plugin qml-module-qt-labs-settings qml-module-qt-labs-folderlistmodel
+```
+
+#### Clone repository using git
+
+``` bash
+git clone https://github.com/ColinDuquesnoy/MellowPlayer.git
+```
+
+#### Build
+
+``` bash
+cd MellowPlayer
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+```
+
 ### Archlinux
 
 #### Install dependencies
