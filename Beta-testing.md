@@ -31,7 +31,7 @@ You can use the script to install the following dependencies for the different s
 If you have installed all dependencies it is possible to create MellowPlayer using the script.
 After starting the script, simply enter the number e. g. 3 to create MellowPlayer.
 
-Download the script: https://raw.githubusercontent.com/ZeroDot1/Bash_my_little_collection/master/Build_Software/MellowPlayerEasyCreation.sh
+Download the script: https://gitlab.com/ZeroDot1/Bash_my_little_collection/raw/master/Build_Software/MellowPlayerEasyCreation.sh
 
 Screenshot:
 ![DEMO](https://lh3.googleusercontent.com/7IF0y0MIbyN125ex92qsKzeSqK189bblG55N6vKMrKM_-vjW-C4pguG6ZjrOyG8isVTtPWLX7t0sgT_lFA=w1000-no-tmp.jpg)
@@ -57,10 +57,10 @@ Script/source code:
 # along with MellowPlayer.  If not, see <http://www.gnu.org/licenses/>.
 #
 #-----------------------------------------------------------------------------
-# author: ZeroDot1 https://github.com/ZeroDot1 , Colin Duquesnoy https://github.com/ColinDuquesnoy
-# author website: https://goo.gl/ZuWQB2 , https://github.com/ColinDuquesnoy
-# version: 1.0
-# date time: 21.10.2017 17:43
+# author: ZeroDot1 https://gitlab.com/ZeroDot1 , Colin Duquesnoy https://github.com/ColinDuquesnoy
+# author website: https://gitlab.com/ZeroDot1 , https://github.com/ColinDuquesnoy
+# version: 1.4
+# date time: 03.06.2018 17:10
 #-----------------------------------------------------------------------------
 clear
 echo -e "\033[36m""*******************************************************************"
@@ -78,7 +78,7 @@ select option in "${options[@]}"; do
     case "$REPLY" in 
         1) 
         echo "Install dependencies Arch Linux"
-        pacaur -Syy --force base-devel qt5-quickcontrols2 qt5-quickcontrols qt5-graphicaleffects qt5-webengine qt5-translations qt5-svg cmake git xorg-server-xvfb libnotify ;;
+        pacaur -Syy --noconfirm --overwrite base-devel qbs qt5-tools qt5-quickcontrols2 qt5-quickcontrols qt5-graphicaleffects qt5-webengine qt5-translations qt5-svg cmake git xorg-server-xvfb qt5-webengine-widevine libnotify ;;
         2) 
         echo "Install dependencies Ubuntu 17.10"
         sudo apt-get install build-essential git cmake qtbase5-dev qtdeclarative5-dev qtwebengine5-dev qtquickcontrols2-5-dev qtpositioning5-dev qtbase5-private-dev qtdeclarative5-qtquick2-plugin qml-module-qtquick-* qml-module-qtwebengine libqt5svg5-dev qttools5-dev-tools qttranslations5-l10n libnotify-dev qml-module-qt-labs-platform qtdeclarative5-models-plugin qml-module-qt-labs-settings qml-module-qt-labs-folderlistmodel ;;
@@ -107,8 +107,11 @@ select option in "${options[@]}"; do
         echo 'Compile in release mode . . . .'
         sleep 1s
         tput sgr0
-        cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib
-        make
+	qbs --version
+	qbs-setup-toolchains --detect
+	qbs-setup-qt /usr/bin/qmake-qt5 qt5
+	qbs-config defaultProfile qt5
+        qbs build config:release
         tput setaf 2
         popd
         popd
@@ -116,11 +119,10 @@ select option in "${options[@]}"; do
         echo 'If you find a bug while testing MellowPlayer, please report it.'
         echo 'https://github.com/ColinDuquesnoy/MellowPlayer/issues'
         sleep 2s
-        MellowPlayer-develop/MellowPlayer-develop/src/MellowPlayer --log-level 1 ;;
+        MellowPlayer-develop/MellowPlayer-develop/release/install-root/bin/MellowPlayer --log-level 1 ;;
         4) 
         exit 0 
         clear ;;
     esac
 done
-
 ```
